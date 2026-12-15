@@ -1,0 +1,39 @@
+
+### 1. Welcome route
+GET http://localhost:5000/
+
+### 2. Create a task
+POST http://localhost:5000/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Complete REST API assignment",
+  "description": "Build and test the To-Do List API",
+  "isCompleted": false,
+  "dueDate": "2026-12-20"
+}
+
+### 3. Get all tasks
+GET http://localhost:5000/api/tasks
+
+### 4. Get completed tasks
+GET http://localhost:5000/api/tasks?completed=true
+
+### 5. Get incomplete tasks
+GET http://localhost:5000/api/tasks?completed=false
+
+### 6. Get one task
+GET http://localhost:5000/api/tasks/PASTE_TASK_ID_HERE
+
+### 7. Update a task
+PUT http://localhost:5000/api/tasks/PASTE_TASK_ID_HERE
+Content-Type: application/json
+
+{
+  "title": "Updated REST API assignment",
+  "description": "Testing the update endpoint",
+  "isCompleted": true
+}
+
+### 8. Delete a task
+DELETE http://localhost:5000/api/tasks/PASTE_TASK_ID_HERE
